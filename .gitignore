@@ -1,0 +1,20 @@
+# Build outputs & signing keys
+build/
+app/build/
+build_out/
+*.apk
+*.aab
+*.keystore
+*.jks
+local.properties
+
+# Gradle & IDE files
+.gradle/
+.idea/
+*.iml
+.DS_Store
+Thumbs.db
+
+# Machine-local helper scripts
+build_xkeyboard.ps1
+deploy_xkeyboard.ps1
